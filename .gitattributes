@@ -6,3 +6,6 @@
 
 # Preserve the checked preprint artifact bytes, including CSV line endings.
 analysis_preprint_2026-10-15/** -text
+
+# Preserve the delivered educational analysis and data snapshot exactly.
+analysis_quantitative_2026-11-05/** -text
