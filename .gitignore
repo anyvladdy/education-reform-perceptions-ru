@@ -243,3 +243,9 @@ __marimo__/
 # stage2_selenium: собранные данные и локальная соль псевдонимов
 /stage2_selenium/data/
 /stage2_selenium/.secrets/
+
+# Local metadata and repeated stage 1 collection
+.DS_Store
+/stage1/submission/logs/
+/stage1/submission/Демонстрация.xlsx
+/stage1/submission/Повторный_сбор.xlsx
