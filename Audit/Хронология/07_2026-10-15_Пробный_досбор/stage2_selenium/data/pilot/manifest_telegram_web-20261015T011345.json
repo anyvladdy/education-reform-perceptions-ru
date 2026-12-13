@@ -1,0 +1,14 @@
+{
+  "run_id": "telegram_web-20261015T011345",
+  "finished_at": "2026-10-15T01:16:02+03:00",
+  "parser_version": "stage2-0.1",
+  "settings": {
+    "source": "telegram_web",
+    "mode": "pilot"
+  },
+  "sha256": {
+    "collection_log.csv": "0cfdc0dd09103f8153dd7b1f07f8460712070a0786349b02e491431fb60a6be9",
+    "official_sites.csv": "5e6c13cc53ef8a8d97b81b0702370f9437857a29b3c66aa95f4de1cdaae4423b",
+    "telegram_web.csv": "412cda8c773a855dbcd609f346c79e713b706b1c921a33c2b767341da83366fc"
+  }
+}

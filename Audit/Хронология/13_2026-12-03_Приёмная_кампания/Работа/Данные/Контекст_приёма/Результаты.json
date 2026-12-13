@@ -1,0 +1,542 @@
+{
+  "coverage": {
+    "threads": 129,
+    "with_saved_answer": 95,
+    "without_calendar": 2,
+    "without_full_followup": 0,
+    "phases": {
+      "unavailable": 2,
+      "before": 25,
+      "during": 70,
+      "after": 32
+    },
+    "distributions": {
+      "saved_answer_count": {
+        "n": 129,
+        "zeros": 34,
+        "min": 0,
+        "q1": 0.0,
+        "median": 1,
+        "q3": 2.0,
+        "max": 6
+      },
+      "first_saved_answer_lag_days": {
+        "n": 95,
+        "zeros": 14,
+        "min": 0,
+        "q1": 1.0,
+        "median": 1,
+        "q3": 2.0,
+        "max": 383
+      }
+    }
+  },
+  "speed": {
+    "pooled": {
+      "during": {
+        "yes": 55,
+        "n": 70
+      },
+      "outside": {
+        "yes": 31,
+        "n": 57
+      }
+    },
+    "by_year": {
+      "2021": {
+        "during": {
+          "yes": 6,
+          "n": 10
+        },
+        "outside": {
+          "yes": 6,
+          "n": 11
+        }
+      },
+      "2022": {
+        "during": {
+          "yes": 10,
+          "n": 12
+        },
+        "outside": {
+          "yes": 6,
+          "n": 15
+        }
+      },
+      "2023": {
+        "during": {
+          "yes": 6,
+          "n": 9
+        },
+        "outside": {
+          "yes": 6,
+          "n": 8
+        }
+      },
+      "2024": {
+        "during": {
+          "yes": 8,
+          "n": 9
+        },
+        "outside": {
+          "yes": 5,
+          "n": 7
+        }
+      },
+      "2025": {
+        "during": {
+          "yes": 8,
+          "n": 10
+        },
+        "outside": {
+          "yes": 4,
+          "n": 9
+        }
+      },
+      "2026": {
+        "during": {
+          "yes": 17,
+          "n": 20
+        },
+        "outside": {
+          "yes": 4,
+          "n": 7
+        }
+      }
+    },
+    "comparable_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "adjusted_n": 127,
+    "adjusted_difference_pp": 22.4404903932463
+  },
+  "content": {
+    "info_7d": {
+      "pooled": {
+        "during": {
+          "yes": 35,
+          "n": 51
+        },
+        "outside": {
+          "yes": 14,
+          "n": 23
+        }
+      },
+      "by_year": {
+        "2021": {
+          "during": {
+            "yes": 3,
+            "n": 6
+          },
+          "outside": {
+            "yes": 2,
+            "n": 5
+          }
+        },
+        "2022": {
+          "during": {
+            "yes": 3,
+            "n": 9
+          },
+          "outside": {
+            "yes": 3,
+            "n": 3
+          }
+        },
+        "2023": {
+          "during": {
+            "yes": 5,
+            "n": 6
+          },
+          "outside": {
+            "yes": 3,
+            "n": 5
+          }
+        },
+        "2024": {
+          "during": {
+            "yes": 7,
+            "n": 8
+          },
+          "outside": {
+            "yes": 3,
+            "n": 5
+          }
+        },
+        "2025": {
+          "during": {
+            "yes": 4,
+            "n": 7
+          },
+          "outside": {
+            "yes": 2,
+            "n": 3
+          }
+        },
+        "2026": {
+          "during": {
+            "yes": 13,
+            "n": 15
+          },
+          "outside": {
+            "yes": 1,
+            "n": 2
+          }
+        }
+      },
+      "comparable_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "adjusted_n": 74,
+      "adjusted_difference_pp": 6.111647361647363
+    },
+    "route_7d": {
+      "pooled": {
+        "during": {
+          "yes": 11,
+          "n": 51
+        },
+        "outside": {
+          "yes": 3,
+          "n": 23
+        }
+      },
+      "by_year": {
+        "2021": {
+          "during": {
+            "yes": 1,
+            "n": 6
+          },
+          "outside": {
+            "yes": 1,
+            "n": 5
+          }
+        },
+        "2022": {
+          "during": {
+            "yes": 4,
+            "n": 9
+          },
+          "outside": {
+            "yes": 0,
+            "n": 3
+          }
+        },
+        "2023": {
+          "during": {
+            "yes": 1,
+            "n": 6
+          },
+          "outside": {
+            "yes": 0,
+            "n": 5
+          }
+        },
+        "2024": {
+          "during": {
+            "yes": 3,
+            "n": 8
+          },
+          "outside": {
+            "yes": 1,
+            "n": 5
+          }
+        },
+        "2025": {
+          "during": {
+            "yes": 0,
+            "n": 7
+          },
+          "outside": {
+            "yes": 0,
+            "n": 3
+          }
+        },
+        "2026": {
+          "during": {
+            "yes": 2,
+            "n": 15
+          },
+          "outside": {
+            "yes": 1,
+            "n": 2
+          }
+        }
+      },
+      "comparable_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "adjusted_n": 74,
+      "adjusted_difference_pp": 3.840090090090088
+    }
+  },
+  "sensitivity": {
+    "near_window": {
+      "pooled": {
+        "during": {
+          "yes": 55,
+          "n": 70
+        },
+        "outside": {
+          "yes": 21,
+          "n": 28
+        }
+      },
+      "by_year": {
+        "2021": {
+          "during": {
+            "yes": 6,
+            "n": 10
+          },
+          "outside": {
+            "yes": 6,
+            "n": 6
+          }
+        },
+        "2022": {
+          "during": {
+            "yes": 10,
+            "n": 12
+          },
+          "outside": {
+            "yes": 5,
+            "n": 7
+          }
+        },
+        "2023": {
+          "during": {
+            "yes": 6,
+            "n": 9
+          },
+          "outside": {
+            "yes": 2,
+            "n": 2
+          }
+        },
+        "2024": {
+          "during": {
+            "yes": 8,
+            "n": 9
+          },
+          "outside": {
+            "yes": 4,
+            "n": 5
+          }
+        },
+        "2025": {
+          "during": {
+            "yes": 8,
+            "n": 10
+          },
+          "outside": {
+            "yes": 2,
+            "n": 4
+          }
+        },
+        "2026": {
+          "during": {
+            "yes": 17,
+            "n": 20
+          },
+          "outside": {
+            "yes": 2,
+            "n": 4
+          }
+        }
+      },
+      "comparable_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "adjusted_n": 98,
+      "adjusted_difference_pp": 6.162941367022998
+    },
+    "random_id": {
+      "pooled": {
+        "during": {
+          "yes": 55,
+          "n": 69
+        },
+        "outside": {
+          "yes": 27,
+          "n": 51
+        }
+      },
+      "by_year": {
+        "2021": {
+          "during": {
+            "yes": 6,
+            "n": 10
+          },
+          "outside": {
+            "yes": 6,
+            "n": 11
+          }
+        },
+        "2022": {
+          "during": {
+            "yes": 10,
+            "n": 12
+          },
+          "outside": {
+            "yes": 6,
+            "n": 15
+          }
+        },
+        "2023": {
+          "during": {
+            "yes": 6,
+            "n": 9
+          },
+          "outside": {
+            "yes": 6,
+            "n": 8
+          }
+        },
+        "2024": {
+          "during": {
+            "yes": 8,
+            "n": 9
+          },
+          "outside": {
+            "yes": 5,
+            "n": 7
+          }
+        },
+        "2025": {
+          "during": {
+            "yes": 8,
+            "n": 10
+          },
+          "outside": {
+            "yes": 4,
+            "n": 9
+          }
+        },
+        "2026": {
+          "during": {
+            "yes": 17,
+            "n": 19
+          },
+          "outside": {
+            "yes": 0,
+            "n": 1
+          }
+        }
+      },
+      "comparable_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "adjusted_n": 120,
+      "adjusted_difference_pp": 32.39394255841624
+    },
+    "admission_topic": {
+      "pooled": {
+        "during": {
+          "yes": 54,
+          "n": 68
+        },
+        "outside": {
+          "yes": 30,
+          "n": 55
+        }
+      },
+      "by_year": {
+        "2021": {
+          "during": {
+            "yes": 6,
+            "n": 10
+          },
+          "outside": {
+            "yes": 5,
+            "n": 9
+          }
+        },
+        "2022": {
+          "during": {
+            "yes": 10,
+            "n": 11
+          },
+          "outside": {
+            "yes": 6,
+            "n": 15
+          }
+        },
+        "2023": {
+          "during": {
+            "yes": 6,
+            "n": 9
+          },
+          "outside": {
+            "yes": 6,
+            "n": 8
+          }
+        },
+        "2024": {
+          "during": {
+            "yes": 8,
+            "n": 9
+          },
+          "outside": {
+            "yes": 5,
+            "n": 7
+          }
+        },
+        "2025": {
+          "during": {
+            "yes": 7,
+            "n": 9
+          },
+          "outside": {
+            "yes": 4,
+            "n": 9
+          }
+        },
+        "2026": {
+          "during": {
+            "yes": 17,
+            "n": 20
+          },
+          "outside": {
+            "yes": 4,
+            "n": 7
+          }
+        }
+      },
+      "comparable_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "adjusted_n": 123,
+      "adjusted_difference_pp": 23.560342096927457
+    }
+  }
+}

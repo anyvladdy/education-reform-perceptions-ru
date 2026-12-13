@@ -1,0 +1,14 @@
+{
+  "для_сдачи/Анализ.ipynb": "ed6f7dfbf5f516959fdb24b1b42be1ba877ad4de",
+  "для_сдачи/Парсеры/__init__.py": "c532d0b0c61b0b1df8f692d40233c489c54b925a",
+  "для_сдачи/Парсеры/collect.py": "c1da523c6651707ba2ab79c1cebf183effce3ac7",
+  "для_сдачи/Парсеры/common.py": "234bafda4e017239afa28de7b2c3e1b8ead8b889",
+  "для_сдачи/Парсеры/pikabu_parser.py": "15cb3715d0331cd76455a790cf114cfeef946fba",
+  "для_сдачи/Парсеры/prepare_data.py": "e2726cef1c44453aef8d3f1db2c3788b7fe2471d",
+  "для_сдачи/Парсеры/repeat_snapshot.py": "d0df588647cc55e677a3b0e7b3597922fe95fc69",
+  "для_сдачи/Парсеры/tabiturient_parser.py": "29056d6e5fcf2493faa45a83aa304810ce170fef",
+  "для_сдачи/Парсеры/telegram_parser.py": "062dc4aa63170b614aada60c311bb4e12825dacc",
+  "для_сдачи/Подготовка_данных.ipynb": "702c3e5085c99bbc5f3ea6c2eb994c7409fca9f1",
+  "для_сдачи/Подготовка_данных.py": "4cea7249bc735c3ef99a9306d81d4dc69ee56e94",
+  "для_сдачи/Этап_1_три_парсера.ipynb": "bcb26e95023be319d1e24b33200852e956419e2c"
+}

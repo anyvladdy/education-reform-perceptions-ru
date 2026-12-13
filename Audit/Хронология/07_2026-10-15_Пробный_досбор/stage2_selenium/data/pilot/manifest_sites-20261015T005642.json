@@ -1,0 +1,60 @@
+{
+  "run_id": "sites-20261015T005642",
+  "finished_at": "2026-10-15T01:02:08+03:00",
+  "parser_version": "stage2-0.1",
+  "settings": {
+    "source": "sites",
+    "mode": "pilot",
+    "windows": [
+      {
+        "id": "official_windows_2018",
+        "start": "2018-06-01",
+        "end": "2018-09-30"
+      },
+      {
+        "id": "official_windows_2019",
+        "start": "2019-06-01",
+        "end": "2019-09-30"
+      },
+      {
+        "id": "official_windows_2020",
+        "start": "2020-06-01",
+        "end": "2020-09-30"
+      },
+      {
+        "id": "official_windows_2021",
+        "start": "2021-06-01",
+        "end": "2021-09-30"
+      },
+      {
+        "id": "official_windows_2022",
+        "start": "2022-06-01",
+        "end": "2022-09-30"
+      },
+      {
+        "id": "official_windows_2023",
+        "start": "2023-06-01",
+        "end": "2023-09-30"
+      },
+      {
+        "id": "official_windows_2024",
+        "start": "2024-06-01",
+        "end": "2024-09-30"
+      },
+      {
+        "id": "official_windows_2025",
+        "start": "2025-06-01",
+        "end": "2025-09-30"
+      },
+      {
+        "id": "official_windows_2026",
+        "start": "2026-06-01",
+        "end": "2026-09-30"
+      }
+    ]
+  },
+  "sha256": {
+    "collection_log.csv": "3246c5eb90dddc2a2b0a5b7854a7bf7959d16f0eb87d6036ad8119035089aa03",
+    "official_sites.csv": "5e6c13cc53ef8a8d97b81b0702370f9437857a29b3c66aa95f4de1cdaae4423b"
+  }
+}

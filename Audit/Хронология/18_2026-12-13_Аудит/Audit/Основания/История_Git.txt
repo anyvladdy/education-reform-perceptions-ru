@@ -1,0 +1,89 @@
+f75319ddfcd7822aa6d3144e1332a8fb617437e4 2026-10-13T22:44:19+03:00 Import existing project materials: setup/python-project
+
+A	stage1/src/common.py
+b074c828487e7fdf57a137b2b0341c9bb224a509 2026-10-13T22:44:19+03:00 Import existing project materials: collect/state-messages
+
+A	stage1/src/telegram_parser.py
+3ee82b4e01ce41f4b8f4dfc544ad612cc05404d7 2026-10-13T22:44:20+03:00 Import existing project materials: collect/admissions-qa
+
+A	stage1/inspect_missing_tabiturient.py
+A	stage1/inspect_tabiturient.py
+A	stage1/run_tabiturient.py
+A	stage1/src/tabiturient_parser.py
+95a23fd7f6c786f706b3f7158d532e2e52ca9141 2026-10-13T22:44:21+03:00 Import existing project materials: collect/public-discussions
+
+A	stage1/src/pikabu_parser.py
+360ff68fcf51b211fc10f6c2415761377429d4ad 2026-10-13T22:44:22+03:00 Import existing project materials: data/normalize-corpora
+
+A	stage1/export_results.py
+A	stage1/src/prepare_data.py
+01fd712eb9e1dea3015de5acc377edba1e464e3a 2026-10-13T22:44:29+03:00 Import existing project materials: demo/reproducible-run
+
+A	outputs/01a11318-2071-7052-80fa-6b378dc037f6/stage1/Этап_1_три_парсера.ipynb
+A	stage1/build_notebook.py
+A	stage1/check_notebook_offline.py
+A	stage1/check_parsers.py
+A	stage1/collect.py
+A	stage1/execute_notebook.py
+A	stage1/package_project.py
+c6dd2bf6040ae28d10611c16266ac6f037ccb259 2026-10-15T00:27:59+03:00 feat(stage2): collectors for ministry sites, Telegram and VK admissions
+
+A	stage2/check_parsers.py
+A	stage2/collect.py
+A	stage2/src/common.py
+A	stage2/src/ministry_sites.py
+A	stage2/src/telegram_mtproto.py
+A	stage2/src/vk_api.py
+7a22a7bcd1f393ca3a16a3d4e95200249740c907 2026-10-15T01:16:37+03:00 feat(stage2_selenium): no-keys collectors for public Telegram channels
+
+A	stage2_selenium/authors.py
+A	stage2_selenium/check_parsers.py
+A	stage2_selenium/collect.py
+A	stage2_selenium/src/telegram_web.py
+f09f0f0775d9730cea28f7e57def1419d2626e76 2026-10-15T02:00:36+03:00 analysis: publish reproducible preliminary corpus results
+
+A	analysis_preprint_2026-10-15/analysis.ipynb
+A	analysis_preprint_2026-10-15/scripts/analyze.py
+A	analysis_preprint_2026-10-15/scripts/author_report.py
+A	analysis_preprint_2026-10-15/scripts/build_report.py
+A	analysis_preprint_2026-10-15/scripts/prepare.py
+A	analysis_preprint_2026-10-15/scripts/prepare_audit.py
+7deb38879d5b7a054711ac67a692f93d2637e1ad 2026-10-15T02:12:07+03:00 viz: clarify family context and reaction coding figure
+
+M	analysis_preprint_2026-10-15/scripts/analyze.py
+M	analysis_preprint_2026-10-15/scripts/author_report.py
+9f29ce068f3e4e16cbe9ac73a6eda872ffc74d5d 2026-10-15T02:35:16+03:00 report: publish author-reviewed analysis and final figures
+
+M	analysis_preprint_2026-10-15/analysis.ipynb
+M	analysis_preprint_2026-10-15/scripts/analyze.py
+M	analysis_preprint_2026-10-15/scripts/author_report.py
+M	analysis_preprint_2026-10-15/scripts/build_report.py
+M	analysis_preprint_2026-10-15/scripts/prepare.py
+10a040445fe02fbc22c91f058f3b1224ac0d73a7 2026-12-01T13:26:57+03:00 analysis: publish quantitative associations learning notebook
+
+A	analysis_quantitative_2026-11-05/Связи_количественных_переменных.ipynb
+A	analysis_quantitative_2026-11-05/Связи_количественных_переменных.py
+1f0110e11614882fb0ae7c6ae10f0f46a6ff8150 2026-12-03T22:41:18+04:00 Prepare code and analysis submission
+
+D	analysis_preprint_2026-10-15/scripts/prepare.py
+D	analysis_preprint_2026-10-15/scripts/prepare_audit.py
+D	stage1/build_notebook.py
+D	stage1/check_notebook_offline.py
+D	stage1/check_parsers.py
+D	stage1/execute_notebook.py
+D	stage1/export_results.py
+D	stage1/inspect_missing_tabiturient.py
+D	stage1/inspect_tabiturient.py
+D	stage1/package_project.py
+D	stage1/run_tabiturient.py
+R100	outputs/01a11318-2071-7052-80fa-6b378dc037f6/stage1/Этап_1_три_парсера.ipynb	stage1/submission/Этап_1_три_парсера.ipynb
+D	stage2/check_parsers.py
+D	stage2/collect.py
+D	stage2/src/common.py
+D	stage2/src/ministry_sites.py
+D	stage2/src/telegram_mtproto.py
+D	stage2/src/vk_api.py
+D	stage2_selenium/authors.py
+D	stage2_selenium/check_parsers.py
+D	stage2_selenium/collect.py
+D	stage2_selenium/src/telegram_web.py

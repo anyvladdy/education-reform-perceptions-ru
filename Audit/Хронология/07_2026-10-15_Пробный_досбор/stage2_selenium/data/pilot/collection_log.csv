@@ -1,0 +1,37 @@
+﻿logged_at,kind,source,url,reason
+2026-10-15T00:56:42+03:00,warning,http,https://edu.gov.ru/press/news/,Проверка TLS отключена: задайте RU_CA_BUNDLE
+2026-10-15T01:00:40+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20180901102540id_/http://minobrnauki.gov.ru:80/ru/press-center/card/?id_4=6,Дата 2018-05-18 вне окон сбора
+2026-10-15T01:00:55+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201104204011id_/https://minobrnauki.gov.ru/ru/press-center/card/?id_4=3225,Дата 2020-10-19 вне окон сбора
+2026-10-15T01:00:56+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201105100048id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3272&utm_source=twitter.com&utm_medium=social&utm_campaign=konsortsiumy--osnova-programmy-strategich&utm_content=44886660,Дата 2020-10-27 вне окон сбора
+2026-10-15T01:00:58+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201105100059id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3272,Дата 2020-10-27 вне окон сбора
+2026-10-15T01:01:02+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201114120121id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3312&utm_source=twitter.com&utm_medium=social&utm_campaign=valeriy-falkov-universitety-i-institut&utm_content=45098392,Дата 2020-11-02 вне окон сбора
+2026-10-15T01:01:07+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201114120130id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3312,Дата 2020-11-02 вне окон сбора
+2026-10-15T01:01:07+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201115130147id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3326&utm_source=twitter.com&utm_medium=social&utm_campaign=valeriy-falkov-prioritet-dlya-universit&utm_content=45098461,Дата 2020-11-06 вне окон сбора
+2026-10-15T01:01:10+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201115130233id_/https://www.minobrnauki.gov.ru/ru/press-center/card/?id_4=3326,Дата 2020-11-06 вне окон сбора
+2026-10-15T01:01:11+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201117065856id_/https://minobrnauki.gov.ru/ru/press-center/card/?id_4=3358,Дата 2020-11-13 вне окон сбора
+2026-10-15T01:01:35+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201123025521id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=25905,Дата 2020-11-21 вне окон сбора
+2026-10-15T01:01:36+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201126081245id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26074,Дата 2020-11-25 вне окон сбора
+2026-10-15T01:01:38+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201205055734id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26448,Дата 2020-12-04 вне окон сбора
+2026-10-15T01:01:42+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201206172302id_/https://minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26443,Дата 2020-12-04 вне окон сбора
+2026-10-15T01:01:44+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201207085510id_/https://minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26488,Дата 2020-12-06 вне окон сбора
+2026-10-15T01:01:45+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201209062702id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26553&fbclid=IwAR1gOWlQQSQeBR5I5HkM1-lL60hRQEXF-qKeTnLmHdEi5Q6ue-51D2Y9wJ8,Дата 2020-12-08 вне окон сбора
+2026-10-15T01:01:47+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201209062733id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26553,Дата 2020-12-08 вне окон сбора
+2026-10-15T01:01:49+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201211080527id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26691,Дата 2020-12-11 вне окон сбора
+2026-10-15T01:01:50+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201215092035id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26762,Дата 2020-12-14 вне окон сбора
+2026-10-15T01:01:53+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20201215092116id_/https://www.minobrnauki.gov.ru/press-center/news/?ELEMENT_ID=26788,Дата 2020-12-15 вне окон сбора
+2026-10-15T01:01:53+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627144405id_/https://minobrnauki.gov.ru/press-center/news/molodezhnaya-politika/84682/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:01:55+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627144430id_/https://minobrnauki.gov.ru/press-center/news/novosti-ministerstva/84656/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:01:56+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627144437id_/https://minobrnauki.gov.ru/press-center/news/novosti-ministerstva/84648/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:01:58+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627144458id_/https://minobrnauki.gov.ru/press-center/news/molodezhnaya-politika/84522/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:01:59+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627154624id_/https://www.minobrnauki.gov.ru/press-center/news/novosti-ministerstva/46819/,Дата 2022-02-07 вне окон сбора
+2026-10-15T01:02:01+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627154647id_/https://www.minobrnauki.gov.ru/press-center/news/novosti-ministerstva/46630/,Дата 2022-02-01 вне окон сбора
+2026-10-15T01:02:03+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240627203845id_/https://minobrnauki.gov.ru/press-center/news/novosti-podvedomstvennykh-uchrezhdeniy/85003/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:02:04+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240628095922id_/https://minobrnauki.gov.ru/press-center/news/nauka/84993/,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:02:06+03:00,skip,state_minobr_wayback,https://web.archive.org/web/20240629002931id_/https://minobrnauki.gov.ru/press-center/news/nauka/76,Публикация есть на текущем сайте: не дублируем
+2026-10-15T01:06:12+03:00,skip,uni_itmo_tg,https://t.me/abit_itmo,Постов без доступного обсуждения: 10
+2026-10-15T01:07:49+03:00,skip,uni_nstu_tg,https://t.me/abitnstu,Постов без доступного обсуждения: 20
+2026-10-15T01:09:50+03:00,skip,uni_dvfu_tg,https://t.me/tvoidvfu,Постов без доступного обсуждения: 1
+2026-10-15T01:10:57+03:00,skip,col_ks54_tg,https://t.me/ks54ru,Постов без доступного обсуждения: 20
+2026-10-15T01:12:00+03:00,skip,col_uktp_tg,https://t.me/uktp_professionalitet,Постов без доступного обсуждения: 20
+2026-10-15T01:13:10+03:00,skip,col_vbmk_tg,https://t.me/vbmkvl,Постов без доступного обсуждения: 10
+2026-10-15T01:16:02+03:00,skip,uni_urfu_tg,https://telegram.me/urfu_ru,Постов без доступного обсуждения: 10
